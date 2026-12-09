@@ -41,4 +41,3 @@ document.querySelector(".filter-container").innerHTML = `
         <span class="card-tag">${images[1].tag}</span>
     </article>
 `;
-
