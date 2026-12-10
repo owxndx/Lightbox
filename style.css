@@ -83,6 +83,10 @@ card-tag {
   transition: all 450ms ease-in-out;
 }
 
+footer {
+  text-align: center;
+  padding: 20px 0;
+}
 .card::before {
   content: "";
   position: absolute;
