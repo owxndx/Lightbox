@@ -30,14 +30,29 @@ const images = [
     tag: "mecano",
   },
 ];
+console.log(images);
+// document.querySelector(".filter-container").innerHTML = `
+//     <article class="card">
+//     <img
+//         src = "${images[5].src}"
+//         alt = "A view of a city"
+//         />
+//         <h3 class="card-title">${images[5].title}</h3>
+//         <span class="card-tag">${images[5].tag}</span>
+//     </article>
 
-document.querySelector(".filter-container").innerHTML = `
+// `
+
+images.forEach((image) => {
+  document.querySelector(".filter-container").innerHTML += `
     <article class="card">
-        <img
-            src="${images[1].src}"
-            alt="cars in the parking "
+    <img
+            src="${image.src}"
+            alt="Some images"
         />
-        <h3 class="card-title">${images[1].title}</h3>
-        <span class="card-tag">${images[1].tag}</span>
-    </article>
-`;
+        
+        <h3 class="card-title">${image.title}</h3>
+        <span class="card-tag">${image.tag}</span>
+        </article>
+    `;
+});
